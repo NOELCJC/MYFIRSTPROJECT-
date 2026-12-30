@@ -1,0 +1,11 @@
+.social-links {
+  list-style: none;
+  display: flex;
+  gap: 16px;
+  padding: 0;
+}
+
+.social-links svg {
+  width: 24px;
+  height: 24px;
+}
